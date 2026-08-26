@@ -1,4 +1,24 @@
-# React + Vite
+# OctoFit Tracker frontend
+
+The React 19 presentation tier uses Vite, Bootstrap, and `react-router-dom`.
+
+## API configuration
+
+Define the Codespaces name in `octofit-tracker/frontend/.env.local` before starting the frontend:
+
+```env
+VITE_CODESPACE_NAME=your-codespace-name
+```
+
+The app requests resources from `https://${VITE_CODESPACE_NAME}-8000.app.github.dev/api/[component]/`. When `VITE_CODESPACE_NAME` is unset, the app shows a configuration notice and does not make a request to an `undefined` URL.
+
+Start the presentation tier with:
+
+```bash
+npm --prefix octofit-tracker/frontend run dev
+```
+
+The frontend is available at `http://localhost:5173`.
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
