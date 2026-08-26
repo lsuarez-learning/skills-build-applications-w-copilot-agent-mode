@@ -21,7 +21,7 @@ async function startServer() {
     await connectDatabase()
     app.listen(port, () => {
       const codespaceName = process.env.CODESPACE_NAME
-      const baseUrl = codespaceName ? `https://${codespaceName}-8000.app.github.dev` : `http://localhost:${port}`
+      const baseUrl = codespaceName ? `https://${codespaceName}-8000.app.github.dev` : 'http://localhost:8000'
       console.log(`OctoFit Tracker API listening at ${baseUrl}`)
     })
   } catch (error) {
